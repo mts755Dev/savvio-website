@@ -1,0 +1,24 @@
+# Savvio
+
+> Savvio is a price-comparison app for iOS and Android. Tagline: Find the Best Price.
+
+Savvio lets people search by text, snap a photo, or upload an image, compare live retailer offers, and get one Best Pick. A confident Best Pick needs a score of 65 or higher with trusted ratings.
+
+## Facts
+
+- Free: 5 text searches and 3 photo searches per day, 3 watchlist items with price alerts
+- Pro: $6.99/month or $49.99/year, billed in-app via Apple or Google
+- Markets: 26 countries with local retailer results
+- Support: business@binarywiz.com
+- App Store: https://apps.apple.com/us/app/savvio-find-the-best-price/id6780478428
+- Google Play: https://play.google.com/store/apps/details?id=online.savvio.app
+
+## Pages
+
+- [Home](https://savvio.binarywiz.com/): product overview, how it works, pricing, FAQ
+- [Privacy Policy](https://savvio.binarywiz.com/privacy): data use and account deletion
+- [Terms of Service](https://savvio.binarywiz.com/terms): app terms
+
+## Optional
+
+- [Sitemap](https://savvio.binarywiz.com/sitemap.xml)
